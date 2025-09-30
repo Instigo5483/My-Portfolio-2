@@ -1,0 +1,19 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+#logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    border: 1px solid rgb(1, 5, 255);
+}
+
+hr {
+    border-style: solid;
+    border-color: rgb(1, 5, 255);
+    cursor: pointer;
+}

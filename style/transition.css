@@ -1,0 +1,15 @@
+f:hover {
+    transition: color 0.5s ease;
+    color: rgb(92, 255, 77);
+}
+
+#logo:hover, #name:hover, ul li:hover {
+    transition: transform 0.5s ease;
+    transform: scale(1.05);
+}
+
+#logo:hover, hr:hover {
+    box-shadow: 1px 1px 1px 1px rgba(92, 255, 77, 0.5);
+    transition: border-color 0.5s ease;
+    border-color: rgb(92, 255, 77);
+}

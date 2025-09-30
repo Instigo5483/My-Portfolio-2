@@ -1,0 +1,50 @@
+.mid {
+    display: flex;
+    position: relative;
+    margin-top: 29px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mleft {
+    max-width: 500px;
+    display: flex;
+    position: relative;
+    font-size: 32px;
+    min-height: 800px;
+}
+
+#dev {
+    object-fit: cover;
+    display: flex;
+    height: 800px;
+}
+
+.mright {
+    display: flex;
+    position: relative;
+    display: flex;
+}
+
+.summary {
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+}
+
+.aboutme {
+    font-size: 32px;
+    text-align: center;
+}
+
+.endp {
+    margin-top: 29px;
+}
+
+.para2 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.para3 {
+    margin-bottom: 30px;
+}

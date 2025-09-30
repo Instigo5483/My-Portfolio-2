@@ -1,0 +1,27 @@
+body {
+    font-family: Salsa, Arial;
+    font-size: 20px;
+    color: rgb(1, 5, 255);
+    margin: 10px 50px 40px 50px;
+    background-color: rgb(4, 8, 11);
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+f {
+    cursor: pointer;
+}
+
+@media (max-width: 1383px) {
+    .mid {
+        flex-direction: column-reverse;
+    }
+}
+
+@media (max-width: 900px) {
+    #dev {
+        width: 100%;
+    }
+}
